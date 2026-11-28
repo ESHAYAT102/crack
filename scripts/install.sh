@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-repo_url="https://gitlab.eshayat.com/eshayat/crack.git"
+repo_url="https://get.eshayat.com/crack.git"
 binary_name="crack"
 install_dir="${XDG_BIN_HOME:-${HOME}/.local/bin}"
 clone_dir=""

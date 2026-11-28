@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://gitlab.eshayat.com/eshayat/crack.git"
+$RepoUrl = "https://get.eshayat.com/crack.git"
 $BinaryName = "crack.exe"
 $InstallDir = Join-Path $HOME ".local\bin"
 $CloneDir = $null
