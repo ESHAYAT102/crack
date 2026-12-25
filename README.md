@@ -2,6 +2,13 @@
 
 Generates a wordlist by pairing every line of an input file with every other line (and their uppercase variants).
 
+## Before you start
+
+- Only use the output to test accounts and systems you own or have written
+  permission to test.
+- Keep real passwords out of commits, issues, and screenshots. Use made-up words
+  in examples, and delete input and output files when finished.
+
 ## Usage
 
 ```
